@@ -1,390 +1,390 @@
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Tehmina124/Tehmina124/main/mybanner.png" width="100%" alt="Tehmina Anwar AI Developer Banner"/>
-
-<br><br>
-
-👋 Hi, I'm Tehmina Anwar
-
-🤖 AI Developer • AI/ML Engineer • Python Developer • Generative AI
-
-<p>
-<strong>Building intelligent, practical & user-focused AI applications</strong><br>
-with <strong>Python • Machine Learning • Generative AI • LLMs • RAG • NLP • Computer Vision</strong>
-</p>
+<p align="center"> <strong>⭐ My Featured AI & Machine Learning Applications</strong><br> Practical projects built using Python, Machine Learning, NLP, Generative AI and Computer Vision. </p>
 
 <br>
 
-<a href="https://tehmina-portfolio-five.vercel.app/">
-<img src="https://img.shields.io/badge/🌐_PORTFOLIO-8B5CF6?style=for-the-badge"/>
-</a>
-<a href="https://www.linkedin.com/in/tehmina-anwar-77b8a8414/">
-<img src="https://img.shields.io/badge/💼_LINKEDIN-7C3AED?style=for-the-badge"/>
-</a>
-<a href="https://github.com/Tehmina124">
-<img src="https://img.shields.io/badge/💻_GITHUB-6366F1?style=for-the-badge"/>
-</a>
-
-</div>
-
-🟣 👩‍💻 ABOUT ME
-
-I'm a Bachelor of Science in Artificial Intelligence (BSAI) student passionate about building practical, intelligent and user-focused AI applications.
-
-My main interests include Python, Artificial Intelligence, Machine Learning, Generative AI, LLMs, RAG, NLP, Computer Vision, Data Analytics and AI Application Development.
-
-I enjoy transforming ideas into working applications, experimenting with modern AI technologies, and learning through hands-on projects.
-
-🚀 My Goal
-
-To grow as a strong AI Developer & AI/ML Engineer and build intelligent solutions that solve real-world problems.
-
-💡 My Approach
-
-Learn → Build → Deploy → Improve
-
-🟣 🧠 AI & TECHNOLOGY STACK
-
-<div align="center">
-
-🐍 Programming
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-
-<br><br>
-
-🤖 AI / Machine Learning
-
-<img src="https://img.shields.io/badge/Artificial_Intelligence-8B5CF6?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Machine_Learning-F59E0B?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Deep_Learning-EC4899?style=for-the-badge"/>
-
-<br><br>
-
-🧠 Generative AI / LLM / NLP
-
-<img src="https://img.shields.io/badge/Generative_AI-7C3AED?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/LLMs-9333EA?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/RAG-6366F1?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/NLP-06B6D4?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Prompt_Engineering-A855F7?style=for-the-badge"/>
-
-<br><br>
-
-👁️ Computer Vision
-
-<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/>
-<img src="https://img.shields.io/badge/YOLO-7C3AED?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/DeepSORT-F97316?style=for-the-badge"/>
-
-<br><br>
-
-📊 Data & AI Applications
-
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
-<img src="https://img.shields.io/badge/Gradio-F97316?style=for-the-badge"/>
-
-<br><br>
-
-🛠️ Tools & Deployment
-
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
-<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
-
-</div>
-
-🟣 🚀 FEATURED AI PROJECTS
-
-<div align="center">
-
-🤖 PROJECT
-
-🛠️ TECHNOLOGIES
-
-🔗 LINK
+<table> <tr> <td width="50%" valign="top">
 
 🎯 AI Object Detection & Tracking
 
-Python • YOLO • DeepSORT • OpenCV • Streamlit
+<p align="center"> <img src="https://img.shields.io/badge/Computer_Vision-7C3AED?style=for-the-badge"/> </p>
 
-🚀 Live Demo
+Intelligent video analytics system that detects and tracks multiple objects using YOLO and DeepSORT.
 
-🎯 AI Career Recommendation Engine
+✨ Features
 
-Python • ML • NLP • Gradio
-
-💻 Project
-
-💬 AI FAQ Chatbot
-
-Python • NLP • TF-IDF • Streamlit
-
-🚀 Live Demo
-
-🤖 AI Customer Support Chatbot
-
-Python • NLP • TF-IDF • Streamlit
-
-🚀 Live Demo
-
-📄 Intelligent Resume Screening System
-
-Python • NLP • AI • Streamlit
-
-💻 Project
-
-📊 AI Business Analytics Assistant
-
-Python • Pandas • ML • Streamlit
-
-🚀 Live Demo
-
-👁️ AI Attendance System
-
-Python • OpenCV • Computer Vision
-
-💻 GitHub
-
-</div>
-
-🟣 🤖 AI & MACHINE LEARNING PROJECTS
-
-🎯 AI Object Detection & Tracking
-
-Intelligent Computer Vision & Video Analytics System
-
-An intelligent Computer Vision and Video Analytics application that detects, tracks and analyzes objects in uploaded videos using YOLO and DeepSORT.
-
-The application provides:
-
-🤖 YOLO real-time object detection
-
-🔍 DeepSORT multi-object tracking
-
+🤖 YOLO object detection
+🔍 DeepSORT tracking
 🆔 Unique object IDs
+👤 People tracking
+🚗 Vehicle tracking
+📍 Movement trajectories
+📊 Analytics & reports
+🎥 Processed video output
 
-👤 People detection & tracking
+🛠️ Tech Stack
 
-🚗 Vehicle detection & tracking
+Python YOLO DeepSORT OpenCV Streamlit Pandas NumPy
 
-📍 Movement trajectory visualization
+<p align="center"> <a href="https://ai-object-detection-tracking-xoydqolhfxgcxmvefv45ac.streamlit.app/"> <img src="https://img.shields.io/badge/🚀_LIVE_DEMO-FF4B4B?style=for-the-badge"/> </a> <br><br> <a href="https://github.com/Tehmina124/AI-Object-Detection-Tracking"> <img src="https://img.shields.io/badge/💻_GITHUB-181717?style=for-the-badge"/> </a> </p>
 
-🚨 Detection alerts
+</td>
 
-📊 Live & final analytics
-
-🎥 Processed video generation
-
-📋 Tracking reports
-
-⬇️ Downloadable results
-
-Technology: Python YOLO DeepSORT OpenCV Streamlit Pandas NumPy
-
-🎓 DecodeLabs AI Internship — Task 4
-
-<div align="center">
-
-<a href="https://ai-object-detection-tracking-xoydqolhfxgcxmvefv45ac.streamlit.app/">
-<img src="https://img.shields.io/badge/🚀_TRY_LIVE_DEMO-FF4B4B?style=for-the-badge"/>
-</a>
-
-<a href="https://github.com/Tehmina124/AI-Object-Detection-Tracking">
-<img src="https://img.shields.io/badge/💻_VIEW_GITHUB-181717?style=for-the-badge"/>
-</a>
-
-</div>
+<td width="50%" valign="top">
 
 🎯 AI Career Recommendation Engine
 
-An intelligent career recommendation system that analyzes users' skills and interests and recommends suitable career paths using Machine Learning and NLP.
+<p align="center"> <img src="https://img.shields.io/badge/Machine_Learning-8B5CF6?style=for-the-badge"/> </p>
 
-Technology: Python ML NLP TF-IDF Logistic Regression Gradio
+Intelligent career recommendation system that analyzes users' skills and interests to recommend suitable career paths.
 
-🔗 💻 GitHub Repository
+✨ Features
+
+🧠 ML-based prediction
+📝 Skill analysis
+🔎 NLP processing
+🎯 Career recommendations
+📊 Text-based analysis
+
+🛠️ Tech Stack
+
+Python Machine Learning NLP TF-IDF Logistic Regression Gradio
+
+<p align="center"> <a href="https://github.com/Tehmina124/AI-Career-Recommendation-Engine"> <img src="https://img.shields.io/badge/💻_VIEW_PROJECT-181717?style=for-the-badge"/> </a> </p>
+
+</td> </tr> </table>
+
+<br><br>
+
+<table> <tr> <td width="50%" valign="top">
 
 💬 AI FAQ Chatbot
 
-An NLP-based FAQ chatbot using TF-IDF and Cosine Similarity to find relevant answers from a knowledge base containing 60 FAQs.
+<p align="center"> <img src="https://img.shields.io/badge/NLP-06B6D4?style=for-the-badge"/> </p>
 
-Technology: Python NLP TF-IDF Cosine Similarity Scikit-learn Streamlit
+NLP-based FAQ chatbot that finds the most relevant answer from a knowledge base containing 60 FAQs.
 
-🚀 🌐 Live Demo
+✨ Features
 
-🔗 💻 GitHub Repository
+💬 Question answering
+🧠 TF-IDF processing
+🔍 Cosine similarity
+📚 FAQ knowledge base
+🎯 Answer matching
+
+🛠️ Tech Stack
+
+Python NLP TF-IDF Scikit-learn Streamlit
+
+<p align="center"> <a href="#"> <img src="https://img.shields.io/badge/🚀_LIVE_DEMO-FF4B4B?style=for-the-badge"/> </a> <br><br> <a href="#"> <img src="https://img.shields.io/badge/💻_GITHUB-181717?style=for-the-badge"/> </a> </p>
+
+</td>
+
+<td width="50%" valign="top">
 
 🤖 AI Customer Support Chatbot
 
-AI-powered customer support chatbot designed to handle questions related to orders, refunds, payments, shipping, returns and accounts.
+<p align="center"> <img src="https://img.shields.io/badge/AI_Chatbot-9333EA?style=for-the-badge"/> </p>
 
-Technology: Python NLP TF-IDF Scikit-learn Streamlit
+AI-powered customer support chatbot designed to answer questions related to orders, refunds, payments, shipping, returns and accounts.
 
-🚀 🌐 Live Demo
+✨ Features
 
-🔗 💻 GitHub Repository
+💬 Natural language queries
+🧠 Intent recognition
+📚 FAQ knowledge base
+🗂️ Conversation context
+🎯 Confidence score
+🛍️ Customer support queries
+
+🛠️ Tech Stack
+
+Python NLP TF-IDF Scikit-learn Streamlit
+
+<p align="center"> <a href="#"> <img src="https://img.shields.io/badge/🚀_LIVE_DEMO-FF4B4B?style=for-the-badge"/> </a> <br><br> <a href="#"> <img src="https://img.shields.io/badge/💻_GITHUB-181717?style=for-the-badge"/> </a> </p>
+
+</td> </tr> </table>
+
+<br><br>
+
+<table> <tr> <td width="50%" valign="top">
 
 📄 Intelligent Resume Screening System
 
-AI-powered resume screening application that analyzes resumes and assists with candidate-job matching using NLP techniques.
+<p align="center"> <img src="https://img.shields.io/badge/NLP-A855F7?style=for-the-badge"/> </p>
 
-Technology: Python NLP AI Streamlit
+AI-powered resume screening application that analyzes resumes and assists with candidate-job matching.
 
-🔗 💻 GitHub Repository
+✨ Features
+
+📄 Resume analysis
+🧠 NLP processing
+🎯 Candidate matching
+📊 Resume evaluation
+🔎 Skill extraction
+
+🛠️ Tech Stack
+
+Python NLP AI Streamlit
+
+<p align="center"> <a href="#"> <img src="https://img.shields.io/badge/💻_GITHUB-181717?style=for-the-badge"/> </a> </p>
+
+</td>
+
+<td width="50%" valign="top">
 
 📊 AI Business Analytics Assistant
 
-Interactive analytics application for data cleaning, sales analysis, visualization, business insights and ML-based prediction.
+<p align="center"> <img src="https://img.shields.io/badge/Data_Analytics-F59E0B?style=for-the-badge"/> </p>
 
-Technology: Python Pandas NumPy Plotly Machine Learning Streamlit
+Interactive business analytics application for data cleaning, visualization, insights and ML-based prediction.
 
-🚀 🌐 Live Demo
+✨ Features
+
+🧹 Data cleaning
+📊 Sales analysis
+📈 Interactive visualization
+💡 Business insights
+🤖 ML prediction
+
+🛠️ Tech Stack
+
+Python Pandas NumPy Plotly Machine Learning Streamlit
+
+<p align="center"> <a href="#"> <img src="https://img.shields.io/badge/🚀_LIVE_DEMO-FF4B4B?style=for-the-badge"/> </a> </p>
+
+</td> </tr> </table>
+
+<br><br>
 
 🟣 👁️ COMPUTER VISION PROJECTS
 
+<br>
+
+<table> <tr> <td width="50%" valign="top">
+
 👁️ AI Attendance System
 
-Face recognition-based attendance application using Computer Vision and OpenCV for automated attendance management.
+Face recognition-based attendance application for automated attendance management.
 
-Technology: Python OpenCV Computer Vision Face Recognition
+✨ Features
+
+👤 Face detection
+🧠 Face recognition
+📋 Automated attendance
+🕐 Attendance records
+
+🛠️ Tech Stack
+
+Python OpenCV Computer Vision Face Recognition
+
+<p align="center"> <a href="#"> <img src="https://img.shields.io/badge/💻_GITHUB-181717?style=for-the-badge"/> </a> </p>
+
+</td>
+
+<td width="50%" valign="top">
+
+🎯 AI Object Tracking
+
+Advanced video analytics system capable of detecting and tracking objects with unique IDs.
+
+🛠️ Tech Stack
+
+Python YOLO DeepSORT OpenCV Streamlit
+
+<p align="center"> <a href="https://ai-object-detection-tracking-xoydqolhfxgcxmvefv45ac.streamlit.app/"> <img src="https://img.shields.io/badge/🚀_LIVE_DEMO-FF4B4B?style=for-the-badge"/> </a> </p>
+
+</td> </tr> </table>
+
+<br><br>
 
 🟣 💻 PYTHON & APPLICATION PROJECTS
+
+<br>
+
+<table> <tr> <td width="33%" valign="top">
 
 💰 Smart Expense Tracker
 
 Expense management application for recording, organizing and analyzing expenses.
 
-Technology: Python Tkinter Data Management
+Tech
 
-🔗 💻 GitHub
+Python Tkinter
+
+<p align="center"> <a href="#"> <img src="https://img.shields.io/badge/💻_GITHUB-181717?style=for-the-badge"/> </a> </p>
+
+</td>
+
+<td width="33%" valign="top">
 
 🧠 Smart Quiz Application
 
-Interactive quiz application with multiple categories, difficulty levels, questions and score tracking.
+Interactive quiz application with categories, difficulty levels, questions and score tracking.
 
-Technology: Python Streamlit
+Tech
 
-🚀 🌐 Live Demo
+Python Streamlit
 
-🔗 💻 GitHub
+<p align="center"> <a href="#"> <img src="https://img.shields.io/badge/🚀_LIVE_DEMO-FF4B4B?style=for-the-badge"/> </a> <br> <a href="#"> <img src="https://img.shields.io/badge/💻_GITHUB-181717?style=for-the-badge"/> </a> </p>
+
+</td>
+
+<td width="33%" valign="top">
 
 🏥 Hospital Management System
 
-Python-based system for managing patients, doctors, appointments, medicines and billing.
+System for managing patients, doctors, appointments, medicines and billing.
 
-Technology: Python OOP JSON
+Tech
 
-🔗 💻 GitHub
+Python OOP JSON
+
+<p align="center"> <a href="#"> <img src="https://img.shields.io/badge/💻_GITHUB-181717?style=for-the-badge"/> </a> </p>
+
+</td> </tr>
+
+<tr> <td width="33%" valign="top">
 
 📝 To-Do List Application
 
-Task management application for adding, updating, deleting, searching, sorting and tracking tasks.
+Task management application for adding, updating, deleting, searching and sorting tasks.
 
-Technology: Python
+Tech
 
-🔗 💻 GitHub
+Python
+
+<p align="center"> <a href="#"> <img src="https://img.shields.io/badge/💻_GITHUB-181717?style=for-the-badge"/> </a> </p>
+
+</td>
+
+<td width="33%" valign="top">
 
 🧮 Python Calculator
 
-Simple calculator application developed to practice Python programming fundamentals and mathematical operations.
+Simple calculator application developed to practice Python fundamentals and mathematical operations.
 
-Technology: Python
+Tech
 
-🔗 💻 GitHub
+Python
+
+<p align="center"> <a href="#"> <img src="https://img.shields.io/badge/💻_GITHUB-181717?style=for-the-badge"/> </a> </p>
+
+</td>
+
+<td width="33%" valign="top">
 
 🔐 Random Password Generator
 
-Customizable password generator developed with Python and available through application interfaces.
+Customizable password generator available through application interfaces.
 
-Technology: Python Tkinter Streamlit
+Tech
 
-🔗 💻 GitHub
+Python Tkinter Streamlit
 
-🚀 🌐 Live Demo
+<p align="center"> <a href="#"> <img src="https://img.shields.io/badge/💻_GITHUB-181717?style=for-the-badge"/> </a> <br> <a href="#"> <img src="https://img.shields.io/badge/🚀_LIVE_DEMO-FF4B4B?style=for-the-badge"/> </a> </p>
+
+</td> </tr> </table>
+
+<br><br>
 
 🟣 🌐 OTHER PROJECTS
+
+<br>
+
+<table> <tr> <td width="50%" valign="top">
 
 🌍 Language Translation Tool
 
 Interactive translation application for entering text, selecting languages and generating translated results.
 
-Technology: Python Streamlit NLP
+🛠️ Technology
 
-🔗 💻 GitHub
+Python Streamlit NLP
 
-🚀 🌐 Live Demo
+<p align="center"> <a href="#"> <img src="https://img.shields.io/badge/💻_GITHUB-181717?style=for-the-badge"/> </a> <br><br> <a href="#"> <img src="https://img.shields.io/badge/🚀_LIVE_DEMO-FF4B4B?style=for-the-badge"/> </a> </p>
+
+</td>
+
+<td width="50%" valign="top">
 
 🌐 Personal Portfolio
 
 Responsive portfolio website showcasing AI projects, technical skills and professional journey.
 
-Technology: HTML CSS JavaScript Vercel
+🛠️ Technology
 
-🌐 Visit Portfolio
+HTML CSS JavaScript Vercel
+
+<p align="center"> <a href="https://tehmina-portfolio-five.vercel.app/"> <img src="https://img.shields.io/badge/🌐_VISIT_PORTFOLIO-8B5CF6?style=for-the-badge"/> </a> </p>
+
+</td> </tr> </table>
+
+<br><br>
 
 🟣 🌱 CURRENTLY LEARNING
 
-<div align="center">
+<p align="center">
 
-<img src="https://img.shields.io/badge/LLMs-9333EA?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/RAG-6366F1?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Prompt_Engineering-A855F7?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/AI_Deployment-7C3AED?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Deep_Learning-EC4899?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Computer_Vision-0EA5E9?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/LLMs-9333EA?style=for-the-badge"/> <img src="https://img.shields.io/badge/RAG-6366F1?style=for-the-badge"/> <img src="https://img.shields.io/badge/Prompt_Engineering-A855F7?style=for-the-badge"/> <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge"/> <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge"/> <img src="https://img.shields.io/badge/AI_Deployment-7C3AED?style=for-the-badge"/> <img src="https://img.shields.io/badge/Deep_Learning-EC4899?style=for-the-badge"/> <img src="https://img.shields.io/badge/Computer_Vision-0EA5E9?style=for-the-badge"/>
 
-</div>
+</p>
+
+<br>
 
 🟣 🎯 MY GOAL
 
+<p align="center">
+
 I'm continuously developing my skills by building, testing and deploying practical AI applications.
 
-My goal is to become a strong AI Developer & AI/ML Engineer capable of designing and deploying intelligent solutions using modern AI technologies.
+<br>
 
-<div align="center">
+<strong>My goal is to become a strong AI Developer & AI/ML Engineer</strong><br>
+capable of designing and deploying intelligent solutions using modern AI technologies.
 
-💡 Learn → Build → Deploy → Improve
+<br><br>
 
-</div>
+<strong>💡 Learn → Build → Deploy → Improve</strong>
+
+</p>
+
+<br>
 
 🟣 📫 LET'S CONNECT
 
-<div align="center">
+<p align="center">
 
-<a href="https://tehmina-portfolio-five.vercel.app/">
-<img src="https://img.shields.io/badge/🌐_PORTFOLIO-8B5CF6?style=for-the-badge"/>
-</a>
+<a href="https://tehmina-portfolio-five.vercel.app/"> <img src="https://img.shields.io/badge/🌐_PORTFOLIO-8B5CF6?style=for-the-badge"/> </a>
 
-<a href="https://www.linkedin.com/in/tehmina-anwar-77b8a8414/">
-<img src="https://img.shields.io/badge/💼_LINKEDIN-7C3AED?style=for-the-badge"/>
-</a>
+ 
 
-<a href="https://github.com/Tehmina124">
-<img src="https://img.shields.io/badge/💻_GITHUB-6366F1?style=for-the-badge"/>
-</a>
+<a href="https://www.linkedin.com/in/tehmina-anwar-77b8a8414/"> <img src="https://img.shields.io/badge/💼_LINKEDIN-7C3AED?style=for-the-badge"/> </a>
+
+ 
+
+<a href="https://github.com/Tehmina124"> <img src="https://img.shields.io/badge/💻_GITHUB-6366F1?style=for-the-badge"/> </a>
 
 <br><br>
 
 📧 <strong>Tehminaanwar713@gmail.com</strong>
 
-</div>
+</p>
+
+<br><br>
 
 <div align="center">
 
-⭐ Thanks for Visiting My Profile!
+⭐ <strong>Thanks for Visiting My Profile!</strong>
+
+<br><br>
 
 ✨ Building intelligent AI solutions, one project at a time.
 
-<br>
+<br><br>
 
-🤖 AI Developer  • 
-🧠 AI/ML Engineer  • 
-🐍 Python Developer  • 
+🤖 AI Developer  • 
+🧠 AI/ML Engineer  • 
+🐍 Python Developer  • 
 🚀 Generative AI
 
 <br><br>
