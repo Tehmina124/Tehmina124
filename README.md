@@ -2,44 +2,48 @@
 
 <img src="https://raw.githubusercontent.com/Tehmina124/Tehmina124/main/mybanner.png" width="100%" alt="Tehmina Anwar AI Developer Banner"/>
 
-<br>
+<br><br>
 
 👋 Hi, I'm Tehmina Anwar
 
 🤖 AI Developer • AI/ML Engineer • Python Developer • Generative AI
 
 <p>
-Building intelligent, practical & user-focused AI applications with
-<strong>Python, Machine Learning, Generative AI, LLMs, RAG, NLP & Computer Vision.</strong>
+<strong>Building intelligent, practical & user-focused AI applications</strong><br>
+with <strong>Python • Machine Learning • Generative AI • LLMs • RAG • NLP • Computer Vision</strong>
 </p>
 
 <br>
 
 <a href="https://tehmina-portfolio-five.vercel.app/">
-<img src="https://img.shields.io/badge/🌐_Portfolio-8B5CF6?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/🌐_PORTFOLIO-8B5CF6?style=for-the-badge"/>
 </a>
 <a href="https://www.linkedin.com/in/tehmina-anwar-77b8a8414/">
-<img src="https://img.shields.io/badge/💼_LinkedIn-7C3AED?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/💼_LINKEDIN-7C3AED?style=for-the-badge"/>
 </a>
 <a href="https://github.com/Tehmina124">
-<img src="https://img.shields.io/badge/💻_GitHub-6366F1?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/💻_GITHUB-6366F1?style=for-the-badge"/>
 </a>
 
 </div>
 
-👩‍💻 About Me
+🟣 👩‍💻 ABOUT ME
 
-I'm a Bachelor of Science in Artificial Intelligence (BSAI) student passionate about building practical and intelligent AI applications.
+I'm a Bachelor of Science in Artificial Intelligence (BSAI) student passionate about building practical, intelligent and user-focused AI applications.
 
-My core interests include Python, AI/ML, Generative AI, LLMs, RAG, NLP, Computer Vision, Data Analytics and AI Application Development.
+My main interests include Python, Artificial Intelligence, Machine Learning, Generative AI, LLMs, RAG, NLP, Computer Vision, Data Analytics and AI Application Development.
 
-I enjoy turning ideas into working applications, experimenting with modern AI technologies, and learning through hands-on projects.
+I enjoy transforming ideas into working applications, experimenting with modern AI technologies, and learning through hands-on projects.
 
-🚀 My goal: Grow as an AI Developer & AI/ML Engineer and build intelligent solutions that solve real-world problems.
+🚀 My Goal
 
-💡 My approach: Learn → Build → Deploy → Improve
+To grow as a strong AI Developer & AI/ML Engineer and build intelligent solutions that solve real-world problems.
 
-🧠 AI & Technology Stack
+💡 My Approach
+
+Learn → Build → Deploy → Improve
+
+🟣 🧠 AI & TECHNOLOGY STACK
 
 <div align="center">
 
@@ -47,11 +51,15 @@ I enjoy turning ideas into working applications, experimenting with modern AI te
 
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
 
+<br><br>
+
 🤖 AI / Machine Learning
 
 <img src="https://img.shields.io/badge/Artificial_Intelligence-8B5CF6?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Machine_Learning-F59E0B?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Deep_Learning-EC4899?style=for-the-badge"/>
+
+<br><br>
 
 🧠 Generative AI / LLM / NLP
 
@@ -61,11 +69,15 @@ I enjoy turning ideas into working applications, experimenting with modern AI te
 <img src="https://img.shields.io/badge/NLP-06B6D4?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Prompt_Engineering-A855F7?style=for-the-badge"/>
 
+<br><br>
+
 👁️ Computer Vision
 
 <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/>
-<img src="https://img.shields.io/badge/YOLO-Object_Detection-purple?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/DeepSORT-Object_Tracking-orange?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/YOLO-7C3AED?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/DeepSORT-F97316?style=for-the-badge"/>
+
+<br><br>
 
 📊 Data & AI Applications
 
@@ -73,6 +85,8 @@ I enjoy turning ideas into working applications, experimenting with modern AI te
 <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
 <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
 <img src="https://img.shields.io/badge/Gradio-F97316?style=for-the-badge"/>
+
+<br><br>
 
 🛠️ Tools & Deployment
 
@@ -83,81 +97,81 @@ I enjoy turning ideas into working applications, experimenting with modern AI te
 
 </div>
 
-🚀 Featured AI Projects
+🟣 🚀 FEATURED AI PROJECTS
 
 <div align="center">
 
-🤖 Project
+🤖 PROJECT
 
-🛠️ Technologies
+🛠️ TECHNOLOGIES
 
-🔗
-
-AI Object Detection & Tracking
-
-Python • YOLO • DeepSORT • OpenCV • Streamlit
-
-Live Demo
-
-AI Career Recommendation Engine
-
-Python • ML • NLP • Gradio
-
-View Project
-
-AI FAQ Chatbot
-
-Python • NLP • TF-IDF • Streamlit
-
-Live Demo
-
-AI Customer Support Chatbot
-
-Python • NLP • TF-IDF • Streamlit
-
-Live Demo
-
-Intelligent Resume Screening System
-
-Python • NLP • AI • Streamlit
-
-View Project
-
-AI Business Analytics Assistant
-
-Python • Pandas • ML • Streamlit
-
-Live Demo
-
-AI Attendance System
-
-Python • OpenCV • Computer Vision
-
-GitHub
-
-</div>
-
-🤖 AI & Machine Learning Projects
+🔗 LINK
 
 🎯 AI Object Detection & Tracking
 
+Python • YOLO • DeepSORT • OpenCV • Streamlit
+
+🚀 Live Demo
+
+🎯 AI Career Recommendation Engine
+
+Python • ML • NLP • Gradio
+
+💻 Project
+
+💬 AI FAQ Chatbot
+
+Python • NLP • TF-IDF • Streamlit
+
+🚀 Live Demo
+
+🤖 AI Customer Support Chatbot
+
+Python • NLP • TF-IDF • Streamlit
+
+🚀 Live Demo
+
+📄 Intelligent Resume Screening System
+
+Python • NLP • AI • Streamlit
+
+💻 Project
+
+📊 AI Business Analytics Assistant
+
+Python • Pandas • ML • Streamlit
+
+🚀 Live Demo
+
+👁️ AI Attendance System
+
+Python • OpenCV • Computer Vision
+
+💻 GitHub
+
+</div>
+
+🟣 🤖 AI & MACHINE LEARNING PROJECTS
+
+🎯 AI Object Detection & Tracking
+
+Intelligent Computer Vision & Video Analytics System
+
 An intelligent Computer Vision and Video Analytics application that detects, tracks and analyzes objects in uploaded videos using YOLO and DeepSORT.
 
-The system provides unique object IDs, movement trajectories, live statistics, detection alerts, analytics, tracking reports and processed video output through an interactive Streamlit dashboard.
+The application provides:
 
-Key Features:
-
-🤖 YOLO object detection
+🤖 YOLO real-time object detection
 
 🔍 DeepSORT multi-object tracking
 
 🆔 Unique object IDs
 
-👤 People detection
+👤 People detection & tracking
 
-🚗 Vehicle detection
+🚗 Vehicle detection & tracking
 
-📍 Object trajectories
+📍 Movement trajectory visualization
 
 🚨 Detection alerts
 
@@ -165,21 +179,31 @@ Key Features:
 
 🎥 Processed video generation
 
+📋 Tracking reports
+
 ⬇️ Downloadable results
 
-Tech: Python YOLO DeepSORT OpenCV Streamlit Pandas NumPy
+Technology: Python YOLO DeepSORT OpenCV Streamlit Pandas NumPy
 
 🎓 DecodeLabs AI Internship — Task 4
 
-🚀 🌐 Live Demo
+<div align="center">
 
-🔗 💻 GitHub Repository
+<a href="https://ai-object-detection-tracking-xoydqolhfxgcxmvefv45ac.streamlit.app/">
+<img src="https://img.shields.io/badge/🚀_TRY_LIVE_DEMO-FF4B4B?style=for-the-badge"/>
+</a>
+
+<a href="https://github.com/Tehmina124/AI-Object-Detection-Tracking">
+<img src="https://img.shields.io/badge/💻_VIEW_GITHUB-181717?style=for-the-badge"/>
+</a>
+
+</div>
 
 🎯 AI Career Recommendation Engine
 
 An intelligent career recommendation system that analyzes users' skills and interests and recommends suitable career paths using Machine Learning and NLP.
 
-Tech: Python ML NLP TF-IDF Logistic Regression Gradio
+Technology: Python ML NLP TF-IDF Logistic Regression Gradio
 
 🔗 💻 GitHub Repository
 
@@ -187,7 +211,7 @@ Tech: Python ML NLP TF-IDF Logistic Regression Gradio
 
 An NLP-based FAQ chatbot using TF-IDF and Cosine Similarity to find relevant answers from a knowledge base containing 60 FAQs.
 
-Tech: Python NLP TF-IDF Cosine Similarity Scikit-learn Streamlit
+Technology: Python NLP TF-IDF Cosine Similarity Scikit-learn Streamlit
 
 🚀 🌐 Live Demo
 
@@ -197,7 +221,7 @@ Tech: Python NLP TF-IDF Cosine Similarity Scikit-learn Streamlit
 
 AI-powered customer support chatbot designed to handle questions related to orders, refunds, payments, shipping, returns and accounts.
 
-Tech: Python NLP TF-IDF Scikit-learn Streamlit
+Technology: Python NLP TF-IDF Scikit-learn Streamlit
 
 🚀 🌐 Live Demo
 
@@ -207,7 +231,7 @@ Tech: Python NLP TF-IDF Scikit-learn Streamlit
 
 AI-powered resume screening application that analyzes resumes and assists with candidate-job matching using NLP techniques.
 
-Tech: Python NLP AI Streamlit
+Technology: Python NLP AI Streamlit
 
 🔗 💻 GitHub Repository
 
@@ -215,25 +239,25 @@ Tech: Python NLP AI Streamlit
 
 Interactive analytics application for data cleaning, sales analysis, visualization, business insights and ML-based prediction.
 
-Tech: Python Pandas NumPy Plotly Machine Learning Streamlit
+Technology: Python Pandas NumPy Plotly Machine Learning Streamlit
 
 🚀 🌐 Live Demo
 
-👁️ Computer Vision Projects
+🟣 👁️ COMPUTER VISION PROJECTS
 
 👁️ AI Attendance System
 
 Face recognition-based attendance application using Computer Vision and OpenCV for automated attendance management.
 
-Tech: Python OpenCV Computer Vision Face Recognition
+Technology: Python OpenCV Computer Vision Face Recognition
 
-💻 Python & Application Projects
+🟣 💻 PYTHON & APPLICATION PROJECTS
 
 💰 Smart Expense Tracker
 
 Expense management application for recording, organizing and analyzing expenses.
 
-Tech: Python Tkinter Data Management
+Technology: Python Tkinter Data Management
 
 🔗 💻 GitHub
 
@@ -241,7 +265,7 @@ Tech: Python Tkinter Data Management
 
 Interactive quiz application with multiple categories, difficulty levels, questions and score tracking.
 
-Tech: Python Streamlit
+Technology: Python Streamlit
 
 🚀 🌐 Live Demo
 
@@ -251,7 +275,7 @@ Tech: Python Streamlit
 
 Python-based system for managing patients, doctors, appointments, medicines and billing.
 
-Tech: Python OOP JSON
+Technology: Python OOP JSON
 
 🔗 💻 GitHub
 
@@ -259,7 +283,7 @@ Tech: Python OOP JSON
 
 Task management application for adding, updating, deleting, searching, sorting and tracking tasks.
 
-Tech: Python
+Technology: Python
 
 🔗 💻 GitHub
 
@@ -267,7 +291,7 @@ Tech: Python
 
 Simple calculator application developed to practice Python programming fundamentals and mathematical operations.
 
-Tech: Python
+Technology: Python
 
 🔗 💻 GitHub
 
@@ -275,19 +299,19 @@ Tech: Python
 
 Customizable password generator developed with Python and available through application interfaces.
 
-Tech: Python Tkinter Streamlit
+Technology: Python Tkinter Streamlit
 
 🔗 💻 GitHub
 
 🚀 🌐 Live Demo
 
-🌐 Other Projects
+🟣 🌐 OTHER PROJECTS
 
 🌍 Language Translation Tool
 
 Interactive translation application for entering text, selecting languages and generating translated results.
 
-Tech: Python Streamlit NLP
+Technology: Python Streamlit NLP
 
 🔗 💻 GitHub
 
@@ -297,57 +321,74 @@ Tech: Python Streamlit NLP
 
 Responsive portfolio website showcasing AI projects, technical skills and professional journey.
 
-Tech: HTML CSS JavaScript Vercel
+Technology: HTML CSS JavaScript Vercel
 
 🌐 Visit Portfolio
 
-🌱 Currently Learning
+🟣 🌱 CURRENTLY LEARNING
 
 <div align="center">
 
-🤖 LLMs • 🔍 RAG • 🧠 Prompt Engineering • ⚡ FastAPI
-• 🎨 Streamlit • 🚀 AI Deployment • 🧬 Deep Learning • 👁️ Computer Vision
+<img src="https://img.shields.io/badge/LLMs-9333EA?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/RAG-6366F1?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Prompt_Engineering-A855F7?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/AI_Deployment-7C3AED?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Deep_Learning-EC4899?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Computer_Vision-0EA5E9?style=for-the-badge"/>
 
 </div>
 
-🎯 My Goal
+🟣 🎯 MY GOAL
 
 I'm continuously developing my skills by building, testing and deploying practical AI applications.
 
 My goal is to become a strong AI Developer & AI/ML Engineer capable of designing and deploying intelligent solutions using modern AI technologies.
 
+<div align="center">
+
 💡 Learn → Build → Deploy → Improve
 
-📫 Let's Connect
+</div>
+
+🟣 📫 LET'S CONNECT
 
 <div align="center">
 
 <a href="https://tehmina-portfolio-five.vercel.app/">
-<img src="https://img.shields.io/badge/🌐_Portfolio-8B5CF6?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/🌐_PORTFOLIO-8B5CF6?style=for-the-badge"/>
 </a>
 
 <a href="https://www.linkedin.com/in/tehmina-anwar-77b8a8414/">
-<img src="https://img.shields.io/badge/💼_LinkedIn-7C3AED?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/💼_LINKEDIN-7C3AED?style=for-the-badge"/>
 </a>
 
 <a href="https://github.com/Tehmina124">
-<img src="https://img.shields.io/badge/💻_GitHub-6366F1?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/💻_GITHUB-6366F1?style=for-the-badge"/>
 </a>
+
+<br><br>
+
+📧 <strong>Tehminaanwar713@gmail.com</strong>
 
 </div>
 
-<p align="center">
-📧 <strong>Tehminaanwar713@gmail.com</strong>
-</p>
-
 <div align="center">
 
-⭐ Thanks for visiting my profile!
+⭐ Thanks for Visiting My Profile!
 
 ✨ Building intelligent AI solutions, one project at a time.
 
 <br>
 
-🤖 AI Developer • 🧠 AI/ML Engineer • 🐍 Python Developer • 🚀 Generative AI
+🤖 AI Developer  • 
+🧠 AI/ML Engineer  • 
+🐍 Python Developer  • 
+🚀 Generative AI
+
+<br><br>
+
+<sub>© 2026 <strong>Tehmina Anwar</strong></sub>
 
 </div>
