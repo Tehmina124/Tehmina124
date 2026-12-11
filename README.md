@@ -1,7 +1,7 @@
 
-# 👋 Hi, I'm Tehmina Anwar!
+                                                    # 👋 Hi, I'm Tehmina Anwar!
 
-### 💜 Welcome to My GitHub Profile!
+                                                ### 💜 Welcome to My GitHub Profile!
 
 ![Generative AI](https://img.shields.io/badge/GENERATIVE_AI-6366F1?style=for-the-badge) ![Python Developer](https://img.shields.io/badge/PYTHON_DEVELOPER-0891B2?style=for-the-badge) ![AI Enthusiast](https://img.shields.io/badge/AI_ENTHUSIAST-9333EA?style=for-the-badge)
 
