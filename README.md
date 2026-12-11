@@ -1,15 +1,30 @@
 
-                                                     👋 Hi, I'm Tehmina Anwar!
+<h1 align="center">👋 Hi, I'm Tehmina Anwar!</h1>
 
-                                                     💜 Welcome to My GitHub Profile!
+<h3 align="center">💜 Welcome to My GitHub Profile!</h3>
 
-![Generative AI](https://img.shields.io/badge/GENERATIVE_AI-6366F1?style=for-the-badge) ![Python Developer](https://img.shields.io/badge/PYTHON_DEVELOPER-0891B2?style=for-the-badge) ![AI Enthusiast](https://img.shields.io/badge/AI_ENTHUSIAST-9333EA?style=for-the-badge)
+<p align="center">
+  <img src="https://img.shields.io/badge/GENERATIVE_AI-6366F1?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/PYTHON_DEVELOPER-0891B2?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/AI_ENTHUSIAST-9333EA?style=for-the-badge" />
+</p>
 
-*Exploring Generative AI • Building Intelligent Applications • Turning Ideas into AI Solutions*
+<p align="center">
+  <i>Exploring Generative AI • Building Intelligent Applications • Turning Ideas into AI Solutions</i>
+</p>
 
-[![GitHub](https://img.shields.io/badge/GITHUB-VISIT_PROFILE-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Tehmina124) [![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tehmina-anwar-77b8a8414/) [![Portfolio](https://img.shields.io/badge/PORTFOLIO-EXPLORE-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://tehmina-portfolio-five.vercel.app/)
+<p align="center">
+  <a href="https://github.com/Tehmina124">
+    <img src="https://img.shields.io/badge/GITHUB-VISIT_PROFILE-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/tehmina-anwar-77b8a8414/">
+    <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://tehmina-portfolio-five.vercel.app/">
+    <img src="https://img.shields.io/badge/PORTFOLIO-EXPLORE-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
+</p>
 
----
 
 # 👩‍💻 ABOUT ME
 
