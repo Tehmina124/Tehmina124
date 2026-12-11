@@ -1,332 +1,277 @@
 
-<div align="center">
-
 # 👋 Hi, I'm Tehmina Anwar!
 
 ### 💜 Welcome to My GitHub Profile!
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&pause=1000&color=22D3EE&center=true&vCenter=true&width=750&lines=Generative+AI+Developer+%F0%9F%A4%96;Python+Developer+%F0%9F%90%8D;AI+Enthusiast+%E2%9C%A8" alt="Typing SVG" />
+![Generative AI Developer](https://img.shields.io/badge/Generative_AI-DEVELOPER-6366F1?style=for-the-badge) ![Python Developer](https://img.shields.io/badge/PYTHON-DEVELOPER-0891B2?style=for-the-badge) ![AI Enthusiast](https://img.shields.io/badge/AI-ENTHUSIAST-9333EA?style=for-the-badge)
 
 *Exploring Generative AI • Building Intelligent Applications • Turning Ideas into AI Solutions*
 
-<br/>
-
-<img src="https://img.shields.io/badge/GENERATIVE_AI-DEVELOPER-6366F1?style=for-the-badge" />
-<img src="https://img.shields.io/badge/PYTHON-DEVELOPER-0891B2?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/AI-ENTHUSIAST-9333EA?style=for-the-badge" />
-
-<br/><br/>
-
-<a href="https://github.com/Tehmina124">
-<img src="https://img.shields.io/badge/GITHUB-VISIT_MY_PROFILE-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-<a href="https://www.linkedin.com/in/tehmina-anwar-77b8a8414/">
-<img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="https://tehmina-portfolio-five.vercel.app/">
-<img src="https://img.shields.io/badge/PORTFOLIO-EXPLORE-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" />
-</a>
-
-</div>
+[![GitHub](https://img.shields.io/badge/GITHUB-VISIT_PROFILE-181717?style=for-the-badge&logo=github)](https://github.com/Tehmina124)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/tehmina-anwar-77b8a8414/)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-EXPLORE-7C3AED?style=for-the-badge&logo=vercel)](https://tehmina-portfolio-five.vercel.app/)
 
 ---
 
-## 👩‍💻 ABOUT ME
+# 👩‍💻 ABOUT ME
 
-Hello! I'm **Tehmina Anwar**, a Bachelor of Science in Artificial Intelligence (BSAI) student currently in my 7th semester.
+Hi! I'm **Tehmina Anwar**, a 7th-semester Bachelor of Science in Artificial Intelligence (BSAI) student with a strong passion for Artificial Intelligence and modern AI technologies.
 
-I'm passionate about Artificial Intelligence, Python development, and building intelligent applications. My primary career focus is **Generative AI**, where I'm exploring modern AI technologies and developing practical solutions using Large Language Models and AI-powered systems.
+My primary career focus is **Generative AI Development**. I am passionate about exploring Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), AI Agents, Prompt Engineering, and developing intelligent applications that solve real-world problems.
 
-I have completed four internships across different areas, including:
+I enjoy transforming innovative ideas into practical AI solutions through Python programming, Machine Learning, Natural Language Processing, and Generative AI.
 
-- 🐍 Python Development
-- 🤖 Artificial Intelligence
-- ✨ Generative AI
-- 🧠 Machine Learning
+### 🚀 My Professional Journey
 
-I'm also currently pursuing a **6-month Generative AI internship**, where I'm continuing to improve my practical development and technical skills.
+- Successfully completed 4 internships across Python Development, Artificial Intelligence, Machine Learning, and Generative AI.
+- Currently pursuing a **6-month Generative AI internship** to strengthen my expertise in LLMs and intelligent application development.
+- Gaining hands-on experience in developing AI-powered applications and exploring modern AI technologies.
+- Working on my **Final Year Project (FYP): Plant Disease Detection**, focused on identifying plant diseases using AI and Computer Vision.
+- Continuously learning, experimenting, and improving my technical skills.
 
-I enjoy learning new technologies, solving problems, experimenting with AI tools, and transforming ideas into real-world applications.
+### 🎯 MY CORE INTERESTS
 
-### 🎯 My Core Interests
+![Generative AI](https://img.shields.io/badge/Generative_AI-6366F1?style=flat-square)
+![LLMs](https://img.shields.io/badge/Large_Language_Models-0891B2?style=flat-square)
+![RAG](https://img.shields.io/badge/RAG_Systems-7C3AED?style=flat-square)
+![AI Agents](https://img.shields.io/badge/AI_Agents-0E7490?style=flat-square)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-9333EA?style=flat-square)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-F59E0B?style=flat-square)
+![NLP](https://img.shields.io/badge/NLP-06B6D4?style=flat-square)
+![Computer Vision](https://img.shields.io/badge/Computer_Vision-5C3EE8?style=flat-square)
 
-- Generative AI & Large Language Models
-- Retrieval-Augmented Generation (RAG)
-- AI Agents & Agentic AI
-- Prompt Engineering
-- Natural Language Processing (NLP)
-- Machine Learning
-- Python Development
-- Intelligent AI Applications
-- Computer Vision
+### 💡 MY DEVELOPMENT PHILOSOPHY
 
----
-
-## 🧠 GENERATIVE AI & TECHNOLOGY STACK
-
-<div align="center">
-
-### 🤖 Generative AI
-
-<img src="https://img.shields.io/badge/Generative_AI-2563EB?style=for-the-badge" />
-<img src="https://img.shields.io/badge/LLMs-0891B2?style=for-the-badge" />
-<img src="https://img.shields.io/badge/RAG-6366F1?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Prompt_Engineering-7C3AED?style=for-the-badge" />
-<img src="https://img.shields.io/badge/AI_Agents-0E7490?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Vector_Databases-2563EB?style=for-the-badge" />
-
-### 🐍 Programming & Libraries
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-
-### 💬 Natural Language Processing
-
-<img src="https://img.shields.io/badge/NLP-06B6D4?style=for-the-badge" />
-<img src="https://img.shields.io/badge/TF--IDF-0891B2?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Cosine_Similarity-6366F1?style=for-the-badge" />
-
-### 🖥️ AI Application Development
-
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
-<img src="https://img.shields.io/badge/Gradio-F97316?style=for-the-badge" />
-<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
-
-### 👁️ Machine Learning & Computer Vision
-
-<img src="https://img.shields.io/badge/Machine_Learning-F59E0B?style=for-the-badge" />
-<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
-<img src="https://img.shields.io/badge/YOLO-7C3AED?style=for-the-badge" />
-<img src="https://img.shields.io/badge/DeepSORT-F97316?style=for-the-badge" />
-
-### 🛠️ Tools & Technologies
-
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
-
-</div>
+**Learn → Explore → Build → Experiment → Improve**
 
 ---
 
-## 🚀 FEATURED PROJECTS
+# 🧠 GENERATIVE AI & TECHNOLOGY STACK
 
-### 🎯 1. AI Object Detection & Tracking
+### 🤖 GENERATIVE AI
 
-Computer Vision application for detecting and tracking objects in uploaded videos.
+![Generative AI](https://img.shields.io/badge/Generative_AI-2563EB?style=for-the-badge)
+![LLMs](https://img.shields.io/badge/LLMs-0891B2?style=for-the-badge)
+![RAG](https://img.shields.io/badge/RAG-6366F1?style=for-the-badge)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-7C3AED?style=for-the-badge)
+![AI Agents](https://img.shields.io/badge/AI_Agents-0E7490?style=for-the-badge)
 
-**Features:**
+### 🐍 PROGRAMMING & LIBRARIES
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+
+### 💬 NATURAL LANGUAGE PROCESSING
+
+![NLP](https://img.shields.io/badge/NLP-06B6D4?style=for-the-badge)
+![TF-IDF](https://img.shields.io/badge/TF--IDF-0891B2?style=for-the-badge)
+![Cosine Similarity](https://img.shields.io/badge/Cosine_Similarity-6366F1?style=for-the-badge)
+
+### 🖥️ AI APPLICATION DEVELOPMENT
+
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![Gradio](https://img.shields.io/badge/Gradio-F97316?style=for-the-badge)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+
+### 👁️ MACHINE LEARNING & COMPUTER VISION
+
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-F59E0B?style=for-the-badge)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![YOLO](https://img.shields.io/badge/YOLO-7C3AED?style=for-the-badge)
+![DeepSORT](https://img.shields.io/badge/DeepSORT-F97316?style=for-the-badge)
+
+### 🛠️ TOOLS & TECHNOLOGIES
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+
+---
+
+# 🚀 FEATURED PROJECTS
+
+*Building Practical AI Applications through real-world projects, experimentation, and hands-on development.*
+
+## 🌿 1. Plant Disease Detection — Final Year Project
+
+An AI-based Computer Vision project focused on detecting and identifying plant diseases through leaf image analysis.
+
+**✦ KEY FEATURES**
+- Plant leaf image classification
+- Disease identification through image analysis
+- Image processing and feature extraction
+- AI-based disease detection
+
+**TECH STACK:** Python | Machine Learning | Deep Learning | Computer Vision
+
+**PROJECT STATUS:** 🚧 Currently in Development
+
+---
+
+## 🎯 2. AI Object Detection & Tracking
+
+A Computer Vision application designed to detect and track multiple objects in uploaded videos.
+
+**✦ KEY FEATURES**
 - YOLO-based object detection
 - DeepSORT multi-object tracking
-- Unique object IDs
+- Unique object ID assignment
 - People and vehicle tracking
 - Movement trajectory visualization
-- Tracking analytics
-- Processed video generation
+- Tracking analytics and processed video generation
 
-**Technologies:** Python, YOLO, DeepSORT, OpenCV, Streamlit, Pandas, NumPy
+**TECH STACK:** Python | YOLO | DeepSORT | OpenCV | Streamlit | Pandas | NumPy
 
-<div align="center">
+[![Live Demo](https://img.shields.io/badge/🚀_LIVE_DEMO-2563EB?style=for-the-badge)](https://ai-object-detection-tracking-xoydqolhfxgcxmvefv45ac.streamlit.app/)
+[![Source Code](https://img.shields.io/badge/💻_SOURCE_CODE-181717?style=for-the-badge&logo=github)](https://github.com/Tehmina124/AI-Object-Detection-Tracking)
 
-<a href="https://ai-object-detection-tracking-xoydqolhfxgcxmvefv45ac.streamlit.app/">
-<img src="https://img.shields.io/badge/LIVE_DEMO-2563EB?style=for-the-badge" />
-</a>
-<a href="https://github.com/Tehmina124/AI-Object-Detection-Tracking">
-<img src="https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&logo=github" />
-</a>
+---
 
-</div>
+## 🎬 3. AI Recommendation Engine
 
-### 🎬 2. AI Recommendation Engine
+A personalized movie recommendation system using Machine Learning and Cosine Similarity to recommend movies based on user interests.
 
-Personalized movie recommendation system using Machine Learning and recommendation algorithms.
-
-**Features:**
-- Movie recommendations
+**✦ KEY FEATURES**
+- Personalized movie recommendations
 - Genre-based recommendations
 - Similar movie discovery
 - Content-based filtering
 - Collaborative filtering
-- Cosine Similarity
+- Interactive recommendation interface
 
-**Technologies:** Python, Streamlit, Pandas, NumPy, Scikit-Learn
+**TECH STACK:** Python | Streamlit | Pandas | NumPy | Scikit-Learn | Cosine Similarity
 
-<div align="center">
+[![Live Demo](https://img.shields.io/badge/🚀_LIVE_DEMO-2563EB?style=for-the-badge)](https://ai-recommendation-engine-lg32mauwnpng3qqy9egxft.streamlit.app/)
+[![Source Code](https://img.shields.io/badge/💻_SOURCE_CODE-181717?style=for-the-badge&logo=github)](https://github.com/Tehmina124/AI-Recommendation-Engine)
 
-<a href="https://ai-recommendation-engine-lg32mauwnpng3qqy9egxft.streamlit.app/">
-<img src="https://img.shields.io/badge/LIVE_DEMO-2563EB?style=for-the-badge" />
-</a>
-<a href="https://github.com/Tehmina124/AI-Recommendation-Engine">
-<img src="https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&logo=github" />
-</a>
+---
 
-</div>
+## 📊 4. AI Business Analytics Assistant
 
-### 📊 3. AI Business Analytics Assistant
+An interactive business analytics application for data cleaning, sales analysis, visualization, and Machine Learning-based prediction.
 
-Interactive business analytics application for data cleaning, sales analysis, visualization, and machine learning-based prediction.
-
-**Features:**
-- Data cleaning
-- Sales analysis
-- Interactive visualizations
+**✦ KEY FEATURES**
+- Data cleaning and preprocessing
+- Sales analysis and trend identification
+- Interactive data visualizations
 - Business insights
-- ML-based prediction
-- Report generation
+- Machine Learning-based prediction
+- Automated PDF report generation
 
-**Technologies:** Python, Pandas, NumPy, Plotly, Machine Learning, Streamlit, ReportLab
+**TECH STACK:** Python | Pandas | NumPy | Plotly | Machine Learning | Streamlit | ReportLab
 
-<div align="center">
+[![Live Demo](https://img.shields.io/badge/🚀_LIVE_DEMO-2563EB?style=for-the-badge)](https://ai-business-analytics-assistant-2toqqp4ypuwiavq2v23gk5.streamlit.app/)
 
-<a href="https://ai-business-analytics-assistant-2toqqp4ypuwiavq2v23gk5.streamlit.app/">
-<img src="https://img.shields.io/badge/LIVE_DEMO-2563EB?style=for-the-badge" />
-</a>
+---
 
-</div>
+## 💬 5. AI FAQ Chatbot
 
-### 💬 4. AI FAQ Chatbot
+An NLP-based FAQ chatbot that uses TF-IDF and Cosine Similarity to retrieve relevant answers from a knowledge base containing 60+ FAQs.
 
-NLP-based FAQ chatbot that retrieves relevant answers from a knowledge base containing 60+ FAQs.
-
-**Features:**
-- Natural language questions
+**✦ KEY FEATURES**
+- Natural language question handling
 - TF-IDF text processing
-- Cosine Similarity
+- Cosine Similarity-based matching
 - 60+ FAQ knowledge base
-- Fast responses
-- Interactive interface
+- Fast and relevant responses
+- Interactive user interface
 
-**Technologies:** Python, NLP, TF-IDF, Scikit-Learn, Streamlit
+**TECH STACK:** Python | NLP | TF-IDF | Scikit-Learn | Streamlit
 
-<div align="center">
+[![Live Demo](https://img.shields.io/badge/🚀_LIVE_DEMO-2563EB?style=for-the-badge)](https://ai-faq-chatbot-haabuazmzxqkml2vs2hqgp.streamlit.app/)
+[![Source Code](https://img.shields.io/badge/💻_SOURCE_CODE-181717?style=for-the-badge&logo=github)](https://github.com/Tehmina124/AI-FAQ-Chatbot)
 
-<a href="https://ai-faq-chatbot-haabuazmzxqkml2vs2hqgp.streamlit.app/">
-<img src="https://img.shields.io/badge/LIVE_DEMO-2563EB?style=for-the-badge" />
-</a>
-<a href="https://github.com/Tehmina124/AI-FAQ-Chatbot">
-<img src="https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&logo=github" />
-</a>
+---
 
-</div>
+## 🤖 6. AI Customer Support Chatbot
 
-### 🤖 5. AI Customer Support Chatbot
+An AI-powered customer support application designed to handle customer queries related to orders, refunds, payments, shipping, returns, and account management.
 
-AI-powered customer support application for handling customer queries related to orders, refunds, payments, shipping, returns, and accounts.
-
-**Features:**
+**✦ KEY FEATURES**
 - Customer query handling
 - Intent recognition
-- NLP-based responses
+- NLP-based automated responses
 - Confidence scoring
 - Speech recognition
-- Text-to-speech
+- Text-to-speech functionality
 
-**Technologies:** Python, NLP, TF-IDF, Scikit-Learn, Streamlit, Speech Recognition, gTTS
+**TECH STACK:** Python | NLP | TF-IDF | Scikit-Learn | Streamlit | Speech Recognition | gTTS
 
-<div align="center">
+[![Live Demo](https://img.shields.io/badge/🚀_LIVE_DEMO-2563EB?style=for-the-badge)](https://ai-customer-support-chatbot-k2dnldj9mfkkme2eqok7oz.streamlit.app/)
+[![Source Code](https://img.shields.io/badge/💻_SOURCE_CODE-181717?style=for-the-badge&logo=github)](https://github.com/Tehmina124/AI-Customer-Support-Chatbot)
 
-<a href="https://ai-customer-support-chatbot-k2dnldj9mfkkme2eqok7oz.streamlit.app/">
-<img src="https://img.shields.io/badge/LIVE_DEMO-2563EB?style=for-the-badge" />
-</a>
-<a href="https://github.com/Tehmina124/AI-Customer-Support-Chatbot">
-<img src="https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&logo=github" />
-</a>
+---
 
-</div>
+## 📄 7. Intelligent Resume Screening System
 
-### 📄 6. Intelligent Resume Screening System
+An AI-powered resume screening application designed to analyze resumes and match candidates with relevant job requirements.
 
-AI-powered resume screening application for resume analysis and candidate-job matching.
-
-**Features:**
+**✦ KEY FEATURES**
 - Resume analysis
 - Skill extraction
 - Candidate-job matching
-- NLP processing
-- Intelligent screening
+- NLP-based processing
+- Intelligent resume screening
 
-**Technologies:** Python, NLP, AI, Streamlit
+**TECH STACK:** Python | NLP | Artificial Intelligence | Streamlit
 
-<div align="center">
-
-<a href="https://intelligent-resume-screening-system-fk3gfpbxq73igk9dmqudlw.streamlit.app/">
-<img src="https://img.shields.io/badge/LIVE_DEMO-2563EB?style=for-the-badge" />
-</a>
-<a href="https://github.com/Tehmina124/Intelligent-Resume-Screening-System">
-<img src="https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&logo=github" />
-</a>
-
-</div>
+[![Live Demo](https://img.shields.io/badge/🚀_LIVE_DEMO-2563EB?style=for-the-badge)](https://intelligent-resume-screening-system-fk3gfpbxq73igk9dmqudlw.streamlit.app/)
+[![Source Code](https://img.shields.io/badge/💻_SOURCE_CODE-181717?style=for-the-badge&logo=github)](https://github.com/Tehmina124/Intelligent-Resume-Screening-System)
 
 ---
 
-## 🌱 FINAL YEAR PROJECT (FYP)
-
-### 🌿 Plant Disease Detection System
-
-Currently working on my Final Year Project focused on **Plant Disease Detection** using Artificial Intelligence and Computer Vision.
-
-**Project Focus:**
-- Plant image analysis
-- Disease identification
-- Image classification
-- Computer Vision
-- Deep Learning-based detection
-
-The goal is to develop an intelligent system that can help identify plant diseases through image-based analysis.
-
-<sub>Project currently in development.</sub>
-
----
-
-## 🐍 MORE PYTHON & AI PROJECTS
+# 🐍 MORE PYTHON & AI PROJECTS
 
 | Project | Description |
-|---|---|
-| AI Career Recommendation Engine | Recommends suitable career paths using ML and NLP |
-| AI Resume Builder | AI-based resume building application |
-| Jarvis AI Assistant | Personal AI assistant |
-| Smart Quiz Application | Interactive quiz with score tracking |
-| Random Password Generator | Customizable password generator |
+|:---|:---|
+| AI Career Recommendation Engine | AI-powered career suggestions based on skills and interests |
+| Smart Quiz Application | Interactive quiz with categories and score tracking |
+| Random Password Generator | Customizable password generation using Python |
 | Language Translation Tool | Multi-language translation application |
-| To-Do List Application | Task management application |
-| AI Career Chatbot | Career-related conversational application |
+| To-Do List Application | Task management and progress tracking |
+| Jarvis AI Assistant | Personal AI assistant |
+| AI Resume Builder | AI-based resume building application |
+
+[![Explore Projects](https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-181717?style=for-the-badge&logo=github)](https://github.com/Tehmina124)
 
 ---
 
-## 🌟 CURRENTLY LEARNING & EXPLORING
+# 🌱 CURRENTLY LEARNING & EXPLORING
 
-<div align="center">
+![Generative AI](https://img.shields.io/badge/Generative_AI-2563EB?style=for-the-badge)
+![LLM Applications](https://img.shields.io/badge/LLM_Applications-0891B2?style=for-the-badge)
+![RAG Systems](https://img.shields.io/badge/RAG_Systems-6366F1?style=for-the-badge)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-7C3AED?style=for-the-badge)
+![AI Agents](https://img.shields.io/badge/AI_Agents-0E7490?style=for-the-badge)
+![Vector Databases](https://img.shields.io/badge/Vector_Databases-2563EB?style=for-the-badge)
 
-<img src="https://img.shields.io/badge/Generative_AI-2563EB?style=for-the-badge" />
-<img src="https://img.shields.io/badge/LLM_Applications-0891B2?style=for-the-badge" />
-<img src="https://img.shields.io/badge/RAG_Systems-6366F1?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Prompt_Engineering-7C3AED?style=for-the-badge" />
-<img src="https://img.shields.io/badge/AI_Agents-0E7490?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Vector_Databases-2563EB?style=for-the-badge" />
-
-</div>
-
-I'm continuously improving my knowledge through internships, hands-on projects, practical experimentation, and exploring emerging AI technologies.
+I am continuously expanding my knowledge of Generative AI, LLM-based applications, RAG systems, and AI Agents through internship experience, practical experimentation, and hands-on development.
 
 ---
 
-## 🎯 MY CAREER GOAL
+# 🎯 MY GOAL
 
-My goal is to grow as a **Generative AI Developer** and build intelligent applications using Large Language Models, RAG, AI Agents, NLP, and modern Artificial Intelligence technologies.
+My goal is to grow as a **Generative AI Developer** and specialize in building intelligent applications powered by Large Language Models, RAG, AI Agents, and modern Artificial Intelligence technologies.
 
-I believe in continuous learning, creativity, practical development, and building AI solutions that solve real-world problems.
+I aim to develop innovative AI solutions, explore emerging technologies, and transform creative ideas into practical applications that solve real-world problems.
 
-<div align="center">
-
-### 💜 Learn • Build • Innovate • Grow
-
-**Turning Ideas into Intelligent Solutions!**
+### ✨ Learn • Build • Innovate • Grow
 
 ---
 
-⭐ Thanks for visiting my GitHub Profile!
+# 🤝 LET'S CONNECT
 
-</div>
+*Interested in Artificial Intelligence, Generative AI, collaboration, and building innovative solutions? Let's connect!*
+
+[![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Tehmina124)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tehmina-anwar-77b8a8414/)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://tehmina-portfolio-five.vercel.app/)
+
+⭐ **Thanks for visiting my GitHub profile!**
+
+**Building Intelligent Solutions, One Project at a Time.**
+
+*© 2026 Tehmina Anwar | Generative AI Developer*
