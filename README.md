@@ -13,17 +13,23 @@
   <i>Exploring Generative AI • Building Intelligent Applications • Turning Ideas into AI Solutions</i>
 </p>
 
-<p align="center">
-  <a href="https://github.com/Tehmina124">
-    <img src="https://img.shields.io/badge/GITHUB-VISIT_PROFILE-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/tehmina-anwar-77b8a8414/">
-    <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://tehmina-portfolio-five.vercel.app/">
-    <img src="https://img.shields.io/badge/PORTFOLIO-EXPLORE-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
-</p>
+
+<div align="center">
+
+<a href="https://github.com/Tehmina124">
+  <img src="https://img.shields.io/badge/GITHUB-VISIT_PROFILE-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<a href="https://www.linkedin.com/in/tehmina-anwar-77b8a8414/">
+  <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<a href="https://tehmina-portfolio-five.vercel.app/">
+  <img src="https://img.shields.io/badge/PORTFOLIO-EXPLORE-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" />
+</a>
+
+</div>
+
 
 
 # 👩‍💻 ABOUT ME
