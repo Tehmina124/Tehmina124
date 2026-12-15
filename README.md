@@ -8,11 +8,28 @@
 &#x20; Generative AI | AI/ML Engineer | LLM Applications | RAG Systems | NLP | Computer Vision
 \</h3>
 
-\<p align="center">   Building intelligent AI systems by combining Generative AI, Machine Learning, and modern AI technologies. \</p>
+\<p align="center">
+&#x20; Building intelligent AI systems by combining Generative AI, Machine Learning, and modern AI technologies.
+\</p>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/GENERATIVE_AI-6366F1?style=for-the-badge](https://img.shields.io/badge/GENERATIVE_AI-6366F1?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/AI_ML-0891B2?style=for-the-badge](https://img.shields.io/badge/AI_ML-0891B2?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/LLM_APPLICATIONS-7C3AED?style=for-the-badge](https://img.shields.io/badge/LLM_APPLICATIONS-7C3AED?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/RAG_SYSTEMS-9333EA?style=for-the-badge](https://img.shields.io/badge/RAG_SYSTEMS-9333EA?style=for-the-badge)" /> \</p>
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/GENERATIVE_AI-6366F1?style=for-the-badge](https://img.shields.io/badge/GENERATIVE_AI-6366F1?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/AI_ML-0891B2?style=for-the-badge](https://img.shields.io/badge/AI_ML-0891B2?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/LLM_APPLICATIONS-7C3AED?style=for-the-badge](https://img.shields.io/badge/LLM_APPLICATIONS-7C3AED?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/RAG_SYSTEMS-9333EA?style=for-the-badge](https://img.shields.io/badge/RAG_SYSTEMS-9333EA?style=for-the-badge)" />
+\</p>
 
-\<p align="center">   \<a href="[https://www.linkedin.com/in/tehmina-anwar-77b8a8414/](https://www.linkedin.com/in/tehmina-anwar-77b8a8414/)">     \<img src="[https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="[https://github.com/Tehmina124](https://github.com/Tehmina124)">     \<img src="[https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://tehmina-portfolio-five.vercel.app/](https://tehmina-portfolio-five.vercel.app/)">     \<img src="[https://img.shields.io/badge/PORTFOLIO-7C3AED?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/PORTFOLIO-7C3AED?style=for-the-badge\&logo=vercel\&logoColor=white)" />   \</a> \</p>
+\<p align="center">
+&#x20; \<a href="[https://www.linkedin.com/in/tehmina-anwar-77b8a8414/](https://www.linkedin.com/in/tehmina-anwar-77b8a8414/)">
+&#x20;   \<img src="[https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/Tehmina124](https://github.com/Tehmina124)">
+&#x20;   \<img src="[https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="[https://tehmina-portfolio-five.vercel.app/](https://tehmina-portfolio-five.vercel.app/)">
+&#x20;   \<img src="[https://img.shields.io/badge/PORTFOLIO-7C3AED?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/PORTFOLIO-7C3AED?style=for-the-badge\&logo=vercel\&logoColor=white)" />
+&#x20; \</a>
+\</p>
 
 ---
 
@@ -26,9 +43,9 @@ I am passionate about transforming ideas into practical AI solutions using Pytho
 
 ### 🚀 MY PROFESSIONAL JOURNEY
 
-- Gaining practical experience through Python, AI, and Generative AI internships.
-- Developing AI-powered applications and intelligent systems.
-- Exploring Large Language Models and RAG-based applications.
+- Successfully completed 4 internships across Python Development, Artificial Intelligence, Machine Learning, and Generative AI.
+- Currently pursuing a **6-month Generative AI internship** to strengthen my expertise in LLMs and intelligent application development.
+- Gaining practical experience in building AI-powered applications.
 - Working on my **Final Year Project (FYP): Plant Disease Detection**, focused on identifying plant diseases using AI and Computer Vision.
 - Continuously learning and exploring modern AI technologies.
 
@@ -46,12 +63,14 @@ I am passionate about transforming ideas into practical AI solutions using Pytho
 \</p>
 
 \<p align="center">
-&#x20; \<b>Learn → Explore → Build → Experiment → Improve\</b>
+&#x20; \*\*Learn → Explore → Build → Experiment → Improve\*\*
 \</p>
 
 ---
 
 # 🛠️ TECHNICAL SKILLS
+
+\<div align="center">
 
 ### 🤖 Generative AI & LLM Engineering
 
@@ -106,6 +125,8 @@ I am passionate about transforming ideas into practical AI solutions using Pytho
 &#x20; \<img src="[https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge\&logo=visualstudiocode\&logoColor=white)" />
 &#x20; \<img src="[https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Vercel-000000?style=for-the-badge\&logo=vercel\&logoColor=white)" />
 \</p>
+
+\</div>
 
 ---
 
@@ -177,6 +198,7 @@ A personalized movie recommendation system using Machine Learning and Cosine Sim
 - Genre-based recommendations
 - Similar movie discovery
 - Content-based filtering
+- Collaborative filtering
 - Interactive recommendation interface
 
 **TECH STACK:** Python | Streamlit | Pandas | NumPy | Scikit-Learn | Cosine Similarity
@@ -297,11 +319,7 @@ An AI-based Computer Vision project focused on detecting and identifying plant d
 | To-Do List Application          | Task management and progress tracking                       |
 | AI Resume Builder               | AI-based resume building application                        |
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/Tehmina124](https://github.com/Tehmina124)">
-&#x20;   \<img src="[https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+\<p align="center">   \<a href="[https://github.com/Tehmina124](https://github.com/Tehmina124)">     \<img src="[https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a> \</p>
 
 ---
 
@@ -332,21 +350,9 @@ I aim to develop innovative AI solutions, explore emerging technologies, and tra
 
 # 🤝 LET'S CONNECT
 
-\<p align="center">
-&#x20; Interested in Generative AI, AI/ML, intelligent applications, and building innovative solutions? Let's connect!
-\</p>
+\<p align="center">   Interested in Generative AI, AI/ML, intelligent applications, and building innovative solutions? Let's connect! \</p>
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/Tehmina124](https://github.com/Tehmina124)">
-&#x20;   \<img src="[https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://www.linkedin.com/in/tehmina-anwar-77b8a8414/](https://www.linkedin.com/in/tehmina-anwar-77b8a8414/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://tehmina-portfolio-five.vercel.app/](https://tehmina-portfolio-five.vercel.app/)">
-&#x20;   \<img src="[https://img.shields.io/badge/PORTFOLIO-7C3AED?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/PORTFOLIO-7C3AED?style=for-the-badge\&logo=vercel\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+\<p align="center">   \<a href="[https://github.com/Tehmina124](https://github.com/Tehmina124)">     \<img src="[https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/tehmina-anwar-77b8a8414/](https://www.linkedin.com/in/tehmina-anwar-77b8a8414/)">     \<img src="[https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="[https://tehmina-portfolio-five.vercel.app/](https://tehmina-portfolio-five.vercel.app/)">     \<img src="[https://img.shields.io/badge/PORTFOLIO-7C3AED?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/PORTFOLIO-7C3AED?style=for-the-badge\&logo=vercel\&logoColor=white)" />   \</a> \</p>
 
 \<p align="center">
 &#x20; ⭐ Thanks for visiting my GitHub profile!
