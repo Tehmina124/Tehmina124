@@ -1,33 +1,34 @@
-&#x20;\<p align="center">
-&#x20; \<img src="./Banner" width="100%" alt="Tehmina Anwar Banner">
-\</p>
 
-\<h1 align="center">Hi, I'm Tehmina Anwar 👋\</h1>
+<p align="center">
+  <img src="./Banner" width="100%" alt="Tehmina Anwar Banner">
+</p>
 
-\<h3 align="center">Generative AI | AI/ML Engineer | LLM Applications | RAG Systems | NLP | Computer Vision\</h3>
+<h1 align="center">Hi, I'm Tehmina Anwar 👋</h1>
 
-\<p align="center">
-&#x20; Building intelligent AI systems by combining Generative AI, Machine Learning, and modern AI technologies.
-\</p>
+<h3 align="center">Generative AI | AI/ML Engineer | LLM Applications | RAG Systems | NLP | Computer Vision</h3>
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/GENERATIVE_AI-6366F1?style=for-the-badge](https://img.shields.io/badge/GENERATIVE_AI-6366F1?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/AI_ML-0891B2?style=for-the-badge](https://img.shields.io/badge/AI_ML-0891B2?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/LLM_APPLICATIONS-7C3AED?style=for-the-badge](https://img.shields.io/badge/LLM_APPLICATIONS-7C3AED?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/RAG_SYSTEMS-9333EA?style=for-the-badge](https://img.shields.io/badge/RAG_SYSTEMS-9333EA?style=for-the-badge)" />
-\</p>
+<p align="center">
+  Building intelligent AI systems by combining Generative AI, Machine Learning, and modern AI technologies.
+</p>
 
-\<p align="center">
-&#x20; \<a href="[https://www.linkedin.com/in/tehmina-anwar-77b8a8414/](https://www.linkedin.com/in/tehmina-anwar-77b8a8414/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/Tehmina124](https://github.com/Tehmina124)">
-&#x20;   \<img src="[https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://tehmina-portfolio-five.vercel.app/](https://tehmina-portfolio-five.vercel.app/)">
-&#x20;   \<img src="[https://img.shields.io/badge/PORTFOLIO-7C3AED?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/PORTFOLIO-7C3AED?style=for-the-badge\&logo=vercel\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/GENERATIVE_AI-6366F1?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/AI_ML-0891B2?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/LLM_APPLICATIONS-7C3AED?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/RAG_SYSTEMS-9333EA?style=for-the-badge" />
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/tehmina-anwar-77b8a8414/">
+    <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://github.com/Tehmina124">
+    <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://tehmina-portfolio-five.vercel.app/">
+    <img src="https://img.shields.io/badge/PORTFOLIO-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
+</p>
 
 ---
 
@@ -49,20 +50,20 @@ I am passionate about transforming ideas into practical AI solutions using Pytho
 
 ### 🎯 MY CORE INTERESTS
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/GENERATIVE_AI-6366F1?style=flat-square](https://img.shields.io/badge/GENERATIVE_AI-6366F1?style=flat-square)" />
-&#x20; \<img src="[https://img.shields.io/badge/AI_ML-0891B2?style=flat-square](https://img.shields.io/badge/AI_ML-0891B2?style=flat-square)" />
-&#x20; \<img src="[https://img.shields.io/badge/LLMs-7C3AED?style=flat-square](https://img.shields.io/badge/LLMs-7C3AED?style=flat-square)" />
-&#x20; \<img src="[https://img.shields.io/badge/RAG-9333EA?style=flat-square](https://img.shields.io/badge/RAG-9333EA?style=flat-square)" />
-&#x20; \<img src="[https://img.shields.io/badge/AI_AGENTS-0E7490?style=flat-square](https://img.shields.io/badge/AI_AGENTS-0E7490?style=flat-square)" />
-&#x20; \<img src="[https://img.shields.io/badge/PROMPT_ENGINEERING-06B6D4?style=flat-square](https://img.shields.io/badge/PROMPT_ENGINEERING-06B6D4?style=flat-square)" />
-&#x20; \<img src="[https://img.shields.io/badge/NLP-5C3EE8?style=flat-square](https://img.shields.io/badge/NLP-5C3EE8?style=flat-square)" />
-&#x20; \<img src="[https://img.shields.io/badge/COMPUTER_VISION-F59E0B?style=flat-square](https://img.shields.io/badge/COMPUTER_VISION-F59E0B?style=flat-square)" />
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/GENERATIVE_AI-6366F1?style=flat-square" />
+  <img src="https://img.shields.io/badge/AI_ML-0891B2?style=flat-square" />
+  <img src="https://img.shields.io/badge/LLMs-7C3AED?style=flat-square" />
+  <img src="https://img.shields.io/badge/RAG-9333EA?style=flat-square" />
+  <img src="https://img.shields.io/badge/AI_AGENTS-0E7490?style=flat-square" />
+  <img src="https://img.shields.io/badge/PROMPT_ENGINEERING-06B6D4?style=flat-square" />
+  <img src="https://img.shields.io/badge/NLP-5C3EE8?style=flat-square" />
+  <img src="https://img.shields.io/badge/COMPUTER_VISION-F59E0B?style=flat-square" />
+</p>
 
-\<p align="center">
-&#x20; \<b>Learn → Explore → Build → Experiment → Improve\</b>
-\</p>
+<p align="center">
+  <b>Learn → Explore → Build → Experiment → Improve</b>
+</p>
 
 ---
 
@@ -70,57 +71,57 @@ I am passionate about transforming ideas into practical AI solutions using Pytho
 
 ### 🤖 Generative AI & LLM Engineering
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/GENERATIVE_AI-6366F1?style=for-the-badge](https://img.shields.io/badge/GENERATIVE_AI-6366F1?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/LLMs-0891B2?style=for-the-badge](https://img.shields.io/badge/LLMs-0891B2?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/RAG_SYSTEMS-7C3AED?style=for-the-badge](https://img.shields.io/badge/RAG_SYSTEMS-7C3AED?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/PROMPT_ENGINEERING-9333EA?style=for-the-badge](https://img.shields.io/badge/PROMPT_ENGINEERING-9333EA?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/AI_AGENTS-0E7490?style=for-the-badge](https://img.shields.io/badge/AI_AGENTS-0E7490?style=for-the-badge)" />
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/GENERATIVE_AI-6366F1?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/LLMs-0891B2?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/RAG_SYSTEMS-7C3AED?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/PROMPT_ENGINEERING-9333EA?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/AI_AGENTS-0E7490?style=for-the-badge" />
+</p>
 
 ### 🐍 Programming & Libraries
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge\&logo=scikitlearn\&logoColor=white)" />
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+</p>
 
 ### 💬 Natural Language Processing
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/NLP-06B6D4?style=for-the-badge](https://img.shields.io/badge/NLP-06B6D4?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/TF--IDF-0891B2?style=for-the-badge](https://img.shields.io/badge/TF--IDF-0891B2?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Cosine_Similarity-6366F1?style=for-the-badge](https://img.shields.io/badge/Cosine_Similarity-6366F1?style=for-the-badge)" />
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/NLP-06B6D4?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/TF--IDF-0891B2?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Cosine_Similarity-6366F1?style=for-the-badge" />
+</p>
 
 ### 🖥️ AI Application Development
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge\&logo=streamlit\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Gradio-F97316?style=for-the-badge](https://img.shields.io/badge/Gradio-F97316?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge\&logo=fastapi\&logoColor=white)" />
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
+  <img src="https://img.shields.io/badge/Gradio-F97316?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
+</p>
 
 ### 👁️ Machine Learning & Computer Vision
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Machine_Learning-F59E0B?style=for-the-badge](https://img.shields.io/badge/Machine_Learning-F59E0B?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Deep_Learning-7C3AED?style=for-the-badge](https://img.shields.io/badge/Deep_Learning-7C3AED?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge\&logo=opencv\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/YOLO-0891B2?style=for-the-badge](https://img.shields.io/badge/YOLO-0891B2?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/DeepSORT-F97316?style=for-the-badge](https://img.shields.io/badge/DeepSORT-F97316?style=for-the-badge)" />
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Machine_Learning-F59E0B?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Deep_Learning-7C3AED?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
+  <img src="https://img.shields.io/badge/YOLO-0891B2?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/DeepSORT-F97316?style=for-the-badge" />
+</p>
 
 ### 🔧 Tools & Technologies
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge\&logo=visualstudiocode\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Vercel-000000?style=for-the-badge\&logo=vercel\&logoColor=white)" />
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
+</p>
 
 ---
 
@@ -145,14 +146,14 @@ An intelligent AI-powered personal assistant built using Generative AI and Large
 
 **TECH STACK:** Python | Generative AI | Groq API | LLMs | Streamlit | Computer Vision | Voice Assistant
 
-\<p align="center">
-&#x20; \<a href="[https://jarvisaiassistant-cjwgnfobuhezcfsagvdsbi.streamlit.app/](https://jarvisaiassistant-cjwgnfobuhezcfsagvdsbi.streamlit.app/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LIVE_DEMO-2563EB?style=for-the-badge&logo=streamlit&logoColor=white](https://img.shields.io/badge/LIVE_DEMO-2563EB?style=for-the-badge\&logo=streamlit\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/Tehmina124/jarvis_AI_Assistant](https://github.com/Tehmina124/jarvis_AI_Assistant)">
-&#x20;   \<img src="[https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+<p align="center">
+  <a href="https://jarvisaiassistant-cjwgnfobuhezcfsagvdsbi.streamlit.app/">
+    <img src="https://img.shields.io/badge/LIVE_DEMO-2563EB?style=for-the-badge&logo=streamlit&logoColor=white" />
+  </a>
+  <a href="https://github.com/Tehmina124/jarvis_AI_Assistant">
+    <img src="https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
 
 ---
 
@@ -171,14 +172,14 @@ A Computer Vision application designed to detect and track multiple objects in u
 
 **TECH STACK:** Python | YOLO | DeepSORT | OpenCV | Streamlit | Pandas | NumPy
 
-\<p align="center">
-&#x20; \<a href="[https://ai-object-detection-tracking-xoydqolhfxgcxmvefv45ac.streamlit.app/](https://ai-object-detection-tracking-xoydqolhfxgcxmvefv45ac.streamlit.app/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LIVE_DEMO-2563EB?style=for-the-badge&logo=streamlit&logoColor=white](https://img.shields.io/badge/LIVE_DEMO-2563EB?style=for-the-badge\&logo=streamlit\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/Tehmina124/AI-Object-Detection-Tracking](https://github.com/Tehmina124/AI-Object-Detection-Tracking)">
-&#x20;   \<img src="[https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+<p align="center">
+  <a href="https://ai-object-detection-tracking-xoydqolhfxgcxmvefv45ac.streamlit.app/">
+    <img src="https://img.shields.io/badge/LIVE_DEMO-2563EB?style=for-the-badge&logo=streamlit&logoColor=white" />
+  </a>
+  <a href="https://github.com/Tehmina124/AI-Object-Detection-Tracking">
+    <img src="https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
 
 ---
 
@@ -197,14 +198,14 @@ A personalized movie recommendation system using Machine Learning and Cosine Sim
 
 **TECH STACK:** Python | Streamlit | Pandas | NumPy | Scikit-Learn | Cosine Similarity
 
-\<p align="center">
-&#x20; \<a href="[https://ai-recommendation-engine-lg32mauwnpng3qqy9egxft.streamlit.app/](https://ai-recommendation-engine-lg32mauwnpng3qqy9egxft.streamlit.app/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LIVE_DEMO-2563EB?style=for-the-badge&logo=streamlit&logoColor=white](https://img.shields.io/badge/LIVE_DEMO-2563EB?style=for-the-badge\&logo=streamlit\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/Tehmina124/AI-Recommendation-Engine](https://github.com/Tehmina124/AI-Recommendation-Engine)">
-&#x20;   \<img src="[https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+<p align="center">
+  <a href="https://ai-recommendation-engine-lg32mauwnpng3qqy9egxft.streamlit.app/">
+    <img src="https://img.shields.io/badge/LIVE_DEMO-2563EB?style=for-the-badge&logo=streamlit&logoColor=white" />
+  </a>
+  <a href="https://github.com/Tehmina124/AI-Recommendation-Engine">
+    <img src="https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
 
 ---
 
@@ -223,14 +224,14 @@ An NLP-based FAQ chatbot that uses TF-IDF and Cosine Similarity to retrieve rele
 
 **TECH STACK:** Python | NLP | TF-IDF | Scikit-Learn | Streamlit
 
-\<p align="center">
-&#x20; \<a href="[https://ai-faq-chatbot-haabuazmzxqkml2vs2hqgp.streamlit.app/](https://ai-faq-chatbot-haabuazmzxqkml2vs2hqgp.streamlit.app/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LIVE_DEMO-2563EB?style=for-the-badge&logo=streamlit&logoColor=white](https://img.shields.io/badge/LIVE_DEMO-2563EB?style=for-the-badge\&logo=streamlit\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/Tehmina124/AI-FAQ-Chatbot](https://github.com/Tehmina124/AI-FAQ-Chatbot)">
-&#x20;   \<img src="[https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+<p align="center">
+  <a href="https://ai-faq-chatbot-haabuazmzxqkml2vs2hqgp.streamlit.app/">
+    <img src="https://img.shields.io/badge/LIVE_DEMO-2563EB?style=for-the-badge&logo=streamlit&logoColor=white" />
+  </a>
+  <a href="https://github.com/Tehmina124/AI-FAQ-Chatbot">
+    <img src="https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
 
 ---
 
@@ -249,14 +250,14 @@ An AI-powered customer support application designed to handle customer queries r
 
 **TECH STACK:** Python | NLP | TF-IDF | Scikit-Learn | Streamlit | Speech Recognition | gTTS
 
-\<p align="center">
-&#x20; \<a href="[https://ai-customer-support-chatbot-k2dnldj9mfkkme2eqok7oz.streamlit.app/](https://ai-customer-support-chatbot-k2dnldj9mfkkme2eqok7oz.streamlit.app/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LIVE_DEMO-2563EB?style=for-the-badge&logo=streamlit&logoColor=white](https://img.shields.io/badge/LIVE_DEMO-2563EB?style=for-the-badge\&logo=streamlit\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/Tehmina124/AI-Customer-Support-Chatbot](https://github.com/Tehmina124/AI-Customer-Support-Chatbot)">
-&#x20;   \<img src="[https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+<p align="center">
+  <a href="https://ai-customer-support-chatbot-k2dnldj9mfkkme2eqok7oz.streamlit.app/">
+    <img src="https://img.shields.io/badge/LIVE_DEMO-2563EB?style=for-the-badge&logo=streamlit&logoColor=white" />
+  </a>
+  <a href="https://github.com/Tehmina124/AI-Customer-Support-Chatbot">
+    <img src="https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
 
 ---
 
@@ -274,14 +275,14 @@ An AI-powered resume screening application designed to analyze resumes and match
 
 **TECH STACK:** Python | NLP | Artificial Intelligence | Streamlit
 
-\<p align="center">
-&#x20; \<a href="[https://intelligent-resume-screening-system-fk3gfpbxq73igk9dmqudlw.streamlit.app/](https://intelligent-resume-screening-system-fk3gfpbxq73igk9dmqudlw.streamlit.app/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LIVE_DEMO-2563EB?style=for-the-badge&logo=streamlit&logoColor=white](https://img.shields.io/badge/LIVE_DEMO-2563EB?style=for-the-badge\&logo=streamlit\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/Tehmina124/Intelligent-Resume-Screening-System](https://github.com/Tehmina124/Intelligent-Resume-Screening-System)">
-&#x20;   \<img src="[https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+<p align="center">
+  <a href="https://intelligent-resume-screening-system-fk3gfpbxq73igk9dmqudlw.streamlit.app/">
+    <img src="https://img.shields.io/badge/LIVE_DEMO-2563EB?style=for-the-badge&logo=streamlit&logoColor=white" />
+  </a>
+  <a href="https://github.com/Tehmina124/Intelligent-Resume-Screening-System">
+    <img src="https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
 
 ---
 
@@ -304,33 +305,33 @@ An AI-based Computer Vision project focused on detecting and identifying plant d
 
 # 🐍 MORE PYTHON & AI PROJECTS
 
-| Project                         | Description                                                 |
-| ------------------------------- | ----------------------------------------------------------- |
+| Project | Description |
+|---|---|
 | AI Career Recommendation Engine | AI-powered career suggestions based on skills and interests |
-| Smart Quiz Application          | Interactive quiz with categories and score tracking         |
-| Random Password Generator       | Customizable password generation using Python               |
-| Language Translation Tool       | Multi-language translation application                      |
-| To-Do List Application          | Task management and progress tracking                       |
-| AI Resume Builder               | AI-based resume building application                        |
+| Smart Quiz Application | Interactive quiz with categories and score tracking |
+| Random Password Generator | Customizable password generation using Python |
+| Language Translation Tool | Multi-language translation application |
+| To-Do List Application | Task management and progress tracking |
+| AI Resume Builder | AI-based resume building application |
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/Tehmina124](https://github.com/Tehmina124)">
-&#x20;   \<img src="[https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+<p align="center">
+  <a href="https://github.com/Tehmina124">
+    <img src="https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
 
 ---
 
 # 🌱 CURRENTLY LEARNING & EXPLORING
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/GENERATIVE_AI-2563EB?style=for-the-badge](https://img.shields.io/badge/GENERATIVE_AI-2563EB?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/LLM_APPLICATIONS-0891B2?style=for-the-badge](https://img.shields.io/badge/LLM_APPLICATIONS-0891B2?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/RAG_SYSTEMS-6366F1?style=for-the-badge](https://img.shields.io/badge/RAG_SYSTEMS-6366F1?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/PROMPT_ENGINEERING-7C3AED?style=for-the-badge](https://img.shields.io/badge/PROMPT_ENGINEERING-7C3AED?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/AI_AGENTS-0E7490?style=for-the-badge](https://img.shields.io/badge/AI_AGENTS-0E7490?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/VECTOR_DATABASES-2563EB?style=for-the-badge](https://img.shields.io/badge/VECTOR_DATABASES-2563EB?style=for-the-badge)" />
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/GENERATIVE_AI-2563EB?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/LLM_APPLICATIONS-0891B2?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/RAG_SYSTEMS-6366F1?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/PROMPT_ENGINEERING-7C3AED?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/AI_AGENTS-0E7490?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/VECTOR_DATABASES-2563EB?style=for-the-badge" />
+</p>
 
 I am continuously expanding my knowledge of Generative AI, LLM-based applications, RAG systems, and AI Agents through internship experience, practical experimentation, and hands-on development.
 
@@ -342,22 +343,36 @@ My goal is to grow in the field of **Generative AI and Artificial Intelligence**
 
 I aim to develop innovative AI solutions, explore emerging technologies, and transform creative ideas into practical applications that solve real-world problems.
 
-\<h3 align="center">✨ Learn • Build • Innovate • Grow ✨\</h3>
+<h3 align="center">✨ Learn • Build • Innovate • Grow ✨</h3>
 
 ---
 
 # 🤝 LET'S CONNECT
 
-\<p align="center">   Interested in Generative AI, AI/ML, intelligent applications, and building innovative solutions? Let's connect! \</p>
+<p align="center">
+  Interested in Generative AI, AI/ML, intelligent applications, and building innovative solutions? Let's connect!
+</p>
 
-\<p align="center">   \<a href="[https://github.com/Tehmina124](https://github.com/Tehmina124)">     \<img src="[https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/tehmina-anwar-77b8a8414/](https://www.linkedin.com/in/tehmina-anwar-77b8a8414/)">     \<img src="[https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="[https://tehmina-portfolio-five.vercel.app/](https://tehmina-portfolio-five.vercel.app/)">     \<img src="[https://img.shields.io/badge/PORTFOLIO-7C3AED?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/PORTFOLIO-7C3AED?style=for-the-badge\&logo=vercel\&logoColor=white)" />   \</a> \</p>
+<p align="center">
+  <a href="https://github.com/Tehmina124">
+    <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/tehmina-anwar-77b8a8414/">
+    <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://tehmina-portfolio-five.vercel.app/">
+    <img src="https://img.shields.io/badge/PORTFOLIO-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
+</p>
 
-\<p align="center">   ⭐ Thanks for visiting my GitHub profile! \</p>
+<p align="center">
+  ⭐ Thanks for visiting my GitHub profile!
+</p>
 
-\<p align="center">
-&#x20; \<b>Building Intelligent Solutions, One Project at a Time.\</b>
-\</p>
+<p align="center">
+  <b>Building Intelligent Solutions, One Project at a Time.</b>
+</p>
 
-\<p align="center">
-&#x20; © 2026 Tehmina Anwar
-\</p>
+<p align="center">
+  © 2026 Tehmina Anwar
+</p>
