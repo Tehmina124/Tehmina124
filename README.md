@@ -1,15 +1,17 @@
-&#x20;\<p align="center">
-&#x20; \<img src="./Banner.png" width="100%" alt="Tehmina Anwar Banner">
+
+
+\<p align="center">
+&#x20; \<img src="./Banner" width="100%" alt="Tehmina Anwar Banner">
 \</p>
 
 \<h1 align="center">Hi, I'm Tehmina Anwar 👋\</h1>
 
 \<h3 align="center">
-&#x20; Generative AI | AI/ML Engineer | LLM Applications | RAG Systems | NLP | Computer Vision
+Generative AI | AI/ML Engineer | LLM Applications | RAG Systems | NLP | Computer Vision
 \</h3>
 
 \<p align="center">
-&#x20; Building intelligent AI systems by combining Generative AI, Machine Learning, and modern AI technologies.
+Building intelligent AI systems by combining Generative AI, Machine Learning, and modern AI technologies.
 \</p>
 
 \<p align="center">
@@ -70,8 +72,6 @@ I am passionate about transforming ideas into practical AI solutions using Pytho
 
 # 🛠️ TECHNICAL SKILLS
 
-\<div align="center">
-
 ### 🤖 Generative AI & LLM Engineering
 
 \<p align="center">
@@ -125,8 +125,6 @@ I am passionate about transforming ideas into practical AI solutions using Pytho
 &#x20; \<img src="[https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge\&logo=visualstudiocode\&logoColor=white)" />
 &#x20; \<img src="[https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Vercel-000000?style=for-the-badge\&logo=vercel\&logoColor=white)" />
 \</p>
-
-\</div>
 
 ---
 
@@ -354,18 +352,16 @@ I aim to develop innovative AI solutions, explore emerging technologies, and tra
 
 # 🤝 LET'S CONNECT
 
-\<p align="center">   Interested in Generative AI, AI/ML, intelligent applications, and building innovative solutions? Let's connect! \</p>
+\<p align="center"> Interested in Generative AI, AI/ML, intelligent applications, and building innovative solutions? Let's connect! \</p>
 
 \<p align="center">   \<a href="[https://github.com/Tehmina124](https://github.com/Tehmina124)">     \<img src="[https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/tehmina-anwar-77b8a8414/](https://www.linkedin.com/in/tehmina-anwar-77b8a8414/)">     \<img src="[https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="[https://tehmina-portfolio-five.vercel.app/](https://tehmina-portfolio-five.vercel.app/)">     \<img src="[https://img.shields.io/badge/PORTFOLIO-7C3AED?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/PORTFOLIO-7C3AED?style=for-the-badge\&logo=vercel\&logoColor=white)" />   \</a> \</p>
 
+\<p align="center"> ⭐ Thanks for visiting my GitHub profile! \</p>
+
 \<p align="center">
-&#x20; ⭐ Thanks for visiting my GitHub profile!
+\<b>Building Intelligent Solutions, One Project at a Time.\</b>
 \</p>
 
 \<p align="center">
-&#x20; \<b>Building Intelligent Solutions, One Project at a Time.\</b>
-\</p>
-
-\<p align="center">
-&#x20; © 2026 Tehmina Anwar
+© 2026 Tehmina Anwar
 \</p>
